@@ -1,0 +1,617 @@
+<html lang="en" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevate English | Master Global Communication</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#3b82f6', // Primary Blue
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                            950: '#172554',
+                        },
+                        slate: {
+                            850: '#151f32', // Deep footer color
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.05)',
+                        'glow': '0 0 20px rgba(59, 130, 246, 0.15)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+
+        /* Subtle patterns */
+        .bg-grid-pattern {
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-600 font-sans selection:bg-brand-100 selection:text-brand-900">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed w-full z-50 top-0 bg-white/80 backdrop-blur-md border-b border-slate-100 transition-all duration-300">
+        <div class="container mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-2 group">
+                <div class="w-10 h-10 bg-brand-600 rounded-xl flex items-center justify-center text-white shadow-lg shadow-brand-500/30 group-hover:scale-105 transition-transform duration-300">
+                    <iconify-icon icon="solar:plain-bold" width="24"></iconify-icon>
+                </div>
+                <span class="text-xl font-bold text-slate-900 tracking-tight">Elevate<span class="text-brand-600">.</span></span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="#courses" class="hover:text-brand-600 transition-colors">Courses</a>
+                <a href="#path" class="hover:text-brand-600 transition-colors">Learning Path</a>
+                <a href="#mentors" class="hover:text-brand-600 transition-colors">Mentors</a>
+                <a href="#testimonials" class="hover:text-brand-600 transition-colors">Success Stories</a>
+            </div>
+
+            <!-- CTA -->
+            <div class="hidden md:flex items-center gap-4">
+                <a href="#" class="text-sm font-semibold text-slate-900 hover:text-brand-600 transition-colors">Log In</a>
+                <a href="#courses" class="bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold px-6 py-2.5 rounded-full shadow-lg shadow-brand-500/20 hover:shadow-brand-500/40 transition-all duration-300 transform hover:-translate-y-0.5 flex items-center gap-2">
+                    Get Started
+                    <iconify-icon icon="solar:arrow-right-linear" width="16" stroke-width="2.5"></iconify-icon>
+                </a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button class="md:hidden text-slate-900 p-2">
+                <iconify-icon icon="solar:hamburger-menu-linear" width="28"></iconify-icon>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden">
+        <!-- Background Decor -->
+        <div class="absolute inset-0 bg-grid-pattern opacity-30 pointer-events-none"></div>
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-brand-50/50 to-transparent pointer-events-none -z-10"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-blue-100 rounded-full blur-3xl opacity-30 -translate-x-1/2 translate-y-1/2"></div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                
+                <!-- Left: Content -->
+                <div class="lg:w-1/2 space-y-8 text-center lg:text-left">
+                    <!-- Badge -->
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-50 border border-brand-100 text-brand-600 text-xs font-bold tracking-wide uppercase mx-auto lg:mx-0">
+                        <span class="relative flex h-2 w-2">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-500"></span>
+                        </span>
+                        New Cohort Starting Soon
+                    </div>
+
+                    <h1 class="text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
+                        Master English for Your <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-cyan-500">Global Career</span>
+                    </h1>
+
+                    <p class="text-lg text-slate-500 leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        Break language barriers and unlock international opportunities. Join 12,000+ professionals mastering confidence, fluency, and business communication.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
+                        <a href="#courses" class="w-full sm:w-auto px-8 py-4 bg-brand-600 text-white rounded-xl font-semibold shadow-xl shadow-brand-500/20 hover:bg-brand-700 hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2">
+                            <iconify-icon icon="solar:play-circle-linear" width="22" stroke-width="2"></iconify-icon>
+                            Start Learning English
+                        </a>
+                        <a href="#" class="w-full sm:w-auto px-8 py-4 bg-white text-slate-700 border border-slate-200 rounded-xl font-semibold hover:bg-slate-50 hover:border-slate-300 transition-all duration-300 flex items-center justify-center gap-2">
+                            View Curriculum
+                        </a>
+                    </div>
+
+                    <!-- Trust Signals -->
+                    <div class="pt-8 flex items-center justify-center lg:justify-start gap-4">
+                        <div class="flex -space-x-3">
+                            <img class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=64&amp;h=64" alt="Student">
+                            <img class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&amp;fit=crop&amp;w=64&amp;h=64" alt="Student">
+                            <img class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=64&amp;h=64" alt="Student">
+                            <div class="w-10 h-10 rounded-full border-2 border-white bg-slate-100 flex items-center justify-center text-xs font-bold text-slate-600">+2k</div>
+                        </div>
+                        <div class="text-sm text-slate-500">
+                            <div class="flex text-yellow-400 mb-0.5">
+                                <iconify-icon icon="solar:star-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-bold" width="16"></iconify-icon>
+                            </div>
+                            <span class="font-medium text-slate-900">4.9/5</span> rating from students
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Visual -->
+                <div class="lg:w-1/2 relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl shadow-brand-900/10 border-4 border-white">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&amp;w=2071&amp;auto=format&amp;fit=crop" alt="Students Learning" class="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-700">
+                        
+                        <!-- Floating UI Card 1 -->
+                        <div class="absolute bottom-8 left-8 bg-white/95 backdrop-blur-sm p-4 rounded-2xl shadow-lg border border-slate-100 max-w-[240px] hidden sm:block animate-bounce" style="animation-duration: 3s;">
+                            <div class="flex items-center gap-3 mb-2">
+                                <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600">
+                                    <iconify-icon icon="solar:check-circle-bold" width="24"></iconify-icon>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-500 font-medium">Lesson Completed</p>
+                                    <p class="text-sm font-bold text-slate-900">Business Speaking</p>
+                                </div>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-1.5 mt-2">
+                                <div class="bg-green-500 h-1.5 rounded-full w-full"></div>
+                            </div>
+                        </div>
+
+                        <!-- Floating UI Card 2 -->
+                        <div class="absolute top-8 right-8 bg-white/95 backdrop-blur-sm p-3 rounded-2xl shadow-lg border border-slate-100 flex items-center gap-3 hidden sm:flex">
+                            <div class="relative">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=64&amp;h=64" class="w-10 h-10 rounded-full object-cover">
+                                <span class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-white rounded-full"></span>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-slate-900">Sarah M.</p>
+                                <p class="text-[10px] text-slate-500">Native Instructor</p>
+                            </div>
+                            <div class="ml-2 w-8 h-8 rounded-full bg-red-50 flex items-center justify-center text-red-500">
+                                <iconify-icon icon="solar:microphone-3-linear" width="16"></iconify-icon>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logos -->
+            <div class="mt-20 border-t border-slate-100 pt-10">
+                <p class="text-center text-sm font-semibold text-slate-400 uppercase tracking-wider mb-8">Our students work at top companies</p>
+                <div class="flex flex-wrap justify-center items-center gap-x-12 gap-y-8 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+                    <iconify-icon icon="logos:google" height="24"></iconify-icon>
+                    <iconify-icon icon="logos:microsoft" height="24"></iconify-icon>
+                    <iconify-icon icon="logos:spotify" height="24"></iconify-icon>
+                    <iconify-icon icon="logos:airbnb" height="24"></iconify-icon>
+                    <iconify-icon icon="logos:stripe" height="24"></iconify-icon>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="py-24 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Why Professionals Choose Elevate</h2>
+                <p class="text-slate-500 text-lg">We don't just teach grammar. We build the confidence you need to succeed in real-world scenarios.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white p-8 rounded-3xl shadow-soft hover:shadow-xl transition-shadow duration-300 border border-slate-100 group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-50 flex items-center justify-center text-brand-600 mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <iconify-icon icon="solar:diploma-verified-linear" width="32" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Certified Mentors</h3>
+                    <p class="text-slate-500 leading-relaxed text-sm">Learn from native speakers and certified professionals who understand global business nuances.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-white p-8 rounded-3xl shadow-soft hover:shadow-xl transition-shadow duration-300 border border-slate-100 group">
+                    <div class="w-14 h-14 rounded-2xl bg-teal-50 flex items-center justify-center text-teal-600 mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <iconify-icon icon="solar:chat-round-dots-linear" width="32" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Real Practice</h3>
+                    <p class="text-slate-500 leading-relaxed text-sm">Move beyond theory with 70% of class time dedicated to speaking and live conversation simulations.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-white p-8 rounded-3xl shadow-soft hover:shadow-xl transition-shadow duration-300 border border-slate-100 group">
+                    <div class="w-14 h-14 rounded-2xl bg-purple-50 flex items-center justify-center text-purple-600 mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <iconify-icon icon="solar:laptop-minimalistic-linear" width="32" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Flexible Learning</h3>
+                    <p class="text-slate-500 leading-relaxed text-sm">Access bite-sized lessons 24/7 or schedule live 1-on-1 sessions that fit your busy calendar.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="bg-white p-8 rounded-3xl shadow-soft hover:shadow-xl transition-shadow duration-300 border border-slate-100 group">
+                    <div class="w-14 h-14 rounded-2xl bg-orange-50 flex items-center justify-center text-orange-600 mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <iconify-icon icon="solar:star-circle-linear" width="32" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Career Certificate</h3>
+                    <p class="text-slate-500 leading-relaxed text-sm">Earn a recognized certificate upon completion to showcase your proficiency on LinkedIn and CVs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COURSES SECTION -->
+    <section id="courses" class="py-24 bg-white relative">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div class="max-w-xl">
+                    <span class="text-brand-600 font-bold tracking-wider text-sm uppercase mb-2 block">Our Curriculum</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Find the Perfect Course</h2>
+                </div>
+                <div class="flex gap-2 bg-slate-100 p-1 rounded-lg">
+                    <button class="px-4 py-2 bg-white text-slate-900 shadow-sm rounded-md text-sm font-semibold">All Courses</button>
+                    <button class="px-4 py-2 text-slate-500 hover:text-slate-900 rounded-md text-sm font-medium transition-colors">Business</button>
+                    <button class="px-4 py-2 text-slate-500 hover:text-slate-900 rounded-md text-sm font-medium transition-colors">Exam Prep</button>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Course Card 1 -->
+                <div class="group bg-white rounded-3xl border border-slate-100 overflow-hidden hover:shadow-2xl hover:shadow-slate-200 transition-all duration-300 hover:-translate-y-2 flex flex-col h-full">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&amp;w=2070&amp;auto=format&amp;fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Business English">
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-brand-700 uppercase tracking-wide">
+                            Business
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex items-center gap-1 text-yellow-400 text-xs mb-3">
+                            <iconify-icon icon="solar:star-bold"></iconify-icon>
+                            <span class="text-slate-500 font-medium ml-1">4.9 (2,400 students)</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2 group-hover:text-brand-600 transition-colors">Business English Pro</h3>
+                        <p class="text-slate-500 text-sm mb-6 line-clamp-2">Master negotiations, presentations, and email writing for the corporate world.</p>
+                        
+                        <div class="mt-auto pt-6 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xl font-bold text-slate-900">$199</span>
+                            <button class="w-10 h-10 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <iconify-icon icon="solar:arrow-right-linear" width="20" stroke-width="2"></iconify-icon>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 2 -->
+                <div class="group bg-white rounded-3xl border border-slate-100 overflow-hidden hover:shadow-2xl hover:shadow-slate-200 transition-all duration-300 hover:-translate-y-2 flex flex-col h-full">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&amp;w=2070&amp;auto=format&amp;fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="General English">
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-green-700 uppercase tracking-wide">
+                            General
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex items-center gap-1 text-yellow-400 text-xs mb-3">
+                            <iconify-icon icon="solar:star-bold"></iconify-icon>
+                            <span class="text-slate-500 font-medium ml-1">4.8 (5,120 students)</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2 group-hover:text-brand-600 transition-colors">Conversation Fluency</h3>
+                        <p class="text-slate-500 text-sm mb-6 line-clamp-2">Improve daily speaking skills, pronunciation, and vocabulary.</p>
+                        
+                        <div class="mt-auto pt-6 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xl font-bold text-slate-900">$149</span>
+                            <button class="w-10 h-10 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <iconify-icon icon="solar:arrow-right-linear" width="20" stroke-width="2"></iconify-icon>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 3 -->
+                <div class="group bg-white rounded-3xl border border-slate-100 overflow-hidden hover:shadow-2xl hover:shadow-slate-200 transition-all duration-300 hover:-translate-y-2 flex flex-col h-full">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&amp;w=2070&amp;auto=format&amp;fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="IELTS Prep">
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-purple-700 uppercase tracking-wide">
+                            Exam Prep
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex items-center gap-1 text-yellow-400 text-xs mb-3">
+                            <iconify-icon icon="solar:star-bold"></iconify-icon>
+                            <span class="text-slate-500 font-medium ml-1">5.0 (1,800 students)</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2 group-hover:text-brand-600 transition-colors">IELTS Band 8.0+</h3>
+                        <p class="text-slate-500 text-sm mb-6 line-clamp-2">Comprehensive preparation strategy for Reading, Writing, Listening &amp; Speaking.</p>
+                        
+                        <div class="mt-auto pt-6 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xl font-bold text-slate-900">$249</span>
+                            <button class="w-10 h-10 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <iconify-icon icon="solar:arrow-right-linear" width="20" stroke-width="2"></iconify-icon>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 4 -->
+                <div class="group bg-white rounded-3xl border border-slate-100 overflow-hidden hover:shadow-2xl hover:shadow-slate-200 transition-all duration-300 hover:-translate-y-2 flex flex-col h-full">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&amp;w=1976&amp;auto=format&amp;fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Job Interview">
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-orange-700 uppercase tracking-wide">
+                            Career
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex items-center gap-1 text-yellow-400 text-xs mb-3">
+                            <iconify-icon icon="solar:star-bold"></iconify-icon>
+                            <span class="text-slate-500 font-medium ml-1">4.9 (950 students)</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2 group-hover:text-brand-600 transition-colors">Interview Mastery</h3>
+                        <p class="text-slate-500 text-sm mb-6 line-clamp-2">Ace your next international job interview with confident answers and posture.</p>
+                        
+                        <div class="mt-auto pt-6 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xl font-bold text-slate-900">$129</span>
+                            <button class="w-10 h-10 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                                <iconify-icon icon="solar:arrow-right-linear" width="20" stroke-width="2"></iconify-icon>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LEARNING PATH -->
+    <section id="path" class="py-24 bg-brand-950 text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-10"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-20">
+                <span class="text-brand-300 font-bold tracking-wider text-sm uppercase mb-2 block">Roadmap to Success</span>
+                <h2 class="text-3xl md:text-4xl font-bold">Your Path to Fluency</h2>
+            </div>
+
+            <div class="relative max-w-4xl mx-auto">
+                <!-- Connector Line -->
+                <div class="hidden md:block absolute top-1/2 left-0 w-full h-1 bg-white/10 -translate-y-1/2 rounded-full"></div>
+
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <!-- Step 1 -->
+                    <div class="relative z-10 group">
+                        <div class="w-16 h-16 mx-auto bg-brand-800 border-4 border-brand-950 rounded-full flex items-center justify-center text-xl font-bold mb-6 shadow-glow group-hover:scale-110 transition-transform duration-300 text-brand-300">
+                            1
+                        </div>
+                        <div class="text-center p-6 bg-white/5 backdrop-blur-sm rounded-2xl border border-white/10 hover:bg-white/10 transition-colors">
+                            <h3 class="text-lg font-bold mb-2">Beginner</h3>
+                            <p class="text-sm text-slate-400">Foundation, grammar, and basic phrases.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="relative z-10 group">
+                        <div class="w-16 h-16 mx-auto bg-brand-800 border-4 border-brand-950 rounded-full flex items-center justify-center text-xl font-bold mb-6 shadow-glow group-hover:scale-110 transition-transform duration-300 text-brand-300">
+                            2
+                        </div>
+                        <div class="text-center p-6 bg-white/5 backdrop-blur-sm rounded-2xl border border-white/10 hover:bg-white/10 transition-colors">
+                            <h3 class="text-lg font-bold mb-2">Intermediate</h3>
+                            <p class="text-sm text-slate-400">Conversation simulations and expanded vocabulary.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="relative z-10 group">
+                        <div class="w-16 h-16 mx-auto bg-brand-800 border-4 border-brand-950 rounded-full flex items-center justify-center text-xl font-bold mb-6 shadow-glow group-hover:scale-110 transition-transform duration-300 text-brand-300">
+                            3
+                        </div>
+                        <div class="text-center p-6 bg-white/5 backdrop-blur-sm rounded-2xl border border-white/10 hover:bg-white/10 transition-colors">
+                            <h3 class="text-lg font-bold mb-2">Advanced</h3>
+                            <p class="text-sm text-slate-400">Complex topics, nuances, and speed.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="relative z-10 group">
+                        <div class="w-16 h-16 mx-auto bg-brand-500 border-4 border-brand-950 rounded-full flex items-center justify-center text-xl font-bold mb-6 shadow-[0_0_30px_rgba(59,130,246,0.5)] group-hover:scale-110 transition-transform duration-300 text-white">
+                            <iconify-icon icon="solar:cup-star-bold" width="24"></iconify-icon>
+                        </div>
+                        <div class="text-center p-6 bg-white/5 backdrop-blur-sm rounded-2xl border border-white/10 hover:bg-white/10 transition-colors">
+                            <h3 class="text-lg font-bold mb-2">Pro</h3>
+                            <p class="text-sm text-slate-400">Business negotiation and native-level fluency.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="py-24 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 text-center mb-16">Stories from Our Community</h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 flex flex-col">
+                    <div class="flex text-yellow-400 mb-6">
+                        <iconify-icon icon="solar:star-bold" width="20"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" width="20"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" width="20"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" width="20"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" width="20"></iconify-icon>
+                    </div>
+                    <p class="text-slate-600 mb-8 flex-grow leading-relaxed">"I needed to improve my English for a job promotion. The Business English course was incredibly practical. I got the job!"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=64&amp;h=64" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <p class="text-sm font-bold text-slate-900">David Chen</p>
+                            <p class="text-xs text-slate-400">Software Engineer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-8 rounded-3xl shadow-lg border border-slate-100 transform md:-translate-y-4 flex flex-col">
+                    <div class="flex text-yellow-400 mb-6">
+                        <iconify-icon icon="solar:star-bold" width="20"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" width="20"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" width="20"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" width="20"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" width="20"></iconify-icon>
+                    </div>
+                    <p class="text-slate-600 mb-8 flex-grow leading-relaxed">"The instructors are fantastic. They corrected my pronunciation patiently. I feel much more confident speaking in meetings now."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&amp;fit=crop&amp;w=64&amp;h=64" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <p class="text-sm font-bold text-slate-900">Maria Garcia</p>
+                            <p class="text-xs text-slate-400">Marketing Manager</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 flex flex-col">
+                    <div class="flex text-yellow-400 mb-6">
+                        <iconify-icon icon="solar:star-bold" width="20"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" width="20"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" width="20"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" width="20"></iconify-icon>
+                        <iconify-icon icon="solar:star-bold" width="20"></iconify-icon>
+                    </div>
+                    <p class="text-slate-600 mb-8 flex-grow leading-relaxed">"Preparing for IELTS was stressful until I joined. The structured path helped me score an 8.0. Highly recommended!"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&amp;fit=crop&amp;w=64&amp;h=64" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <p class="text-sm font-bold text-slate-900">James Wilson</p>
+                            <p class="text-xs text-slate-400">University Student</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="py-24 px-6">
+        <div class="container mx-auto">
+            <div class="bg-brand-600 rounded-3xl p-12 md:p-20 text-center relative overflow-hidden shadow-2xl shadow-brand-600/30">
+                <!-- Decorative Circles -->
+                <div class="absolute top-0 left-0 w-64 h-64 bg-white opacity-10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+                <div class="absolute bottom-0 right-0 w-80 h-80 bg-brand-900 opacity-20 rounded-full blur-3xl translate-x-1/3 translate-y-1/3"></div>
+
+                <div class="relative z-10 max-w-3xl mx-auto">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-6 tracking-tight">Ready to Speak with Confidence?</h2>
+                    <p class="text-brand-100 text-lg mb-10 leading-relaxed">Join thousands of students transforming their careers through English mastery. Start your journey today.</p>
+                    
+                    <div class="flex flex-col sm:flex-row justify-center gap-4">
+                        <button class="px-10 py-4 bg-white text-brand-700 font-bold rounded-xl hover:bg-brand-50 hover:scale-105 transition-all duration-300 shadow-xl">
+                            Join English Class Now
+                        </button>
+                        <button class="px-10 py-4 bg-brand-700 border border-brand-500 text-white font-semibold rounded-xl hover:bg-brand-800 transition-all duration-300">
+                            Book Free Assessment
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white border-t border-slate-100 pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-10 mb-16">
+                <!-- Brand -->
+                <div class="col-span-2 lg:col-span-2">
+                    <a href="#" class="flex items-center gap-2 mb-6">
+                        <div class="w-8 h-8 bg-brand-600 rounded-lg flex items-center justify-center text-white">
+                            <iconify-icon icon="solar:plain-bold" width="20"></iconify-icon>
+                        </div>
+                        <span class="text-lg font-bold text-slate-900">Elevate<span class="text-brand-600">.</span></span>
+                    </a>
+                    <p class="text-slate-500 text-sm leading-relaxed max-w-xs mb-6">
+                        Empowering professionals and students worldwide to achieve their goals through effective English communication.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:bg-brand-50 hover:text-brand-600 transition-colors">
+                            <iconify-icon icon="logos:facebook" width="20"></iconify-icon>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:bg-brand-50 hover:text-brand-600 transition-colors">
+                            <iconify-icon icon="logos:twitter" width="20"></iconify-icon>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:bg-brand-50 hover:text-brand-600 transition-colors">
+                            <iconify-icon icon="logos:instagram-icon" width="20"></iconify-icon>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links 1 -->
+                <div>
+                    <h4 class="font-bold text-slate-900 mb-6">Programs</h4>
+                    <ul class="space-y-4 text-sm text-slate-500">
+                        <li><a href="#" class="hover:text-brand-600 transition-colors">Business English</a></li>
+                        <li><a href="#" class="hover:text-brand-600 transition-colors">IELTS Preparation</a></li>
+                        <li><a href="#" class="hover:text-brand-600 transition-colors">Kids &amp; Teens</a></li>
+                        <li><a href="#" class="hover:text-brand-600 transition-colors">Corporate Training</a></li>
+                    </ul>
+                </div>
+
+                <!-- Links 2 -->
+                <div>
+                    <h4 class="font-bold text-slate-900 mb-6">Company</h4>
+                    <ul class="space-y-4 text-sm text-slate-500">
+                        <li><a href="#" class="hover:text-brand-600 transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-brand-600 transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-brand-600 transition-colors">Become a Mentor</a></li>
+                        <li><a href="#" class="hover:text-brand-600 transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Links 3 -->
+                <div>
+                    <h4 class="font-bold text-slate-900 mb-6">Support</h4>
+                    <ul class="space-y-4 text-sm text-slate-500">
+                        <li><a href="#" class="hover:text-brand-600 transition-colors">Help Center</a></li>
+                        <li><a href="#" class="hover:text-brand-600 transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-brand-600 transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-brand-600 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-400">
+                <p>© 2024 Elevate English. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-slate-600">English (US)</a>
+                    <a href="#" class="hover:text-slate-600">Privacy</a>
+                    <a href="#" class="hover:text-slate-600">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+</body></html>
